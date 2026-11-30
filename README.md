@@ -10,7 +10,19 @@ The [W3Schools](https://www.w3schools.com/sql/) SQL tutorial's database recreate
 
 ## Getting Started
 
-Start the Docker services from the repository root.
+Start the Docker services from the repository root. Docker Desktop is enough on Windows; `make` is only for macOS and Linux.
+
+### Windows
+
+```bat
+w3schools.cmd up
+
+w3schools.cmd help
+```
+
+Run that from Command Prompt or PowerShell in this folder. The same commands exist as `up`, `psql`, `down`, `logs`, `reset`, and `reset-all`.
+
+### macOS and Linux
 
 ```sh
 make up

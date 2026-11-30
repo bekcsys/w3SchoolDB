@@ -35,7 +35,13 @@ services:
     volumes:
       - pgadmin_data:/var/lib/pgadmin
       - ./pgadmin/docker-entrypoint.sh:/w3schools-entrypoint.sh:ro
-    entrypoint: ["/bin/sh", "/w3schools-entrypoint.sh"]
+    # Strip CR so a Windows checkout (CRLF) still runs inside the Linux container.
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        tr -d '\r' < /w3schools-entrypoint.sh > /tmp/w3schools-entrypoint.sh
+        exec /bin/sh /tmp/w3schools-entrypoint.sh
     depends_on:
       postgres:
         condition: service_healthy
