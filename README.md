@@ -9,14 +9,14 @@ Original SQL: [`archive/w3schools.sql`](archive/w3schools.sql).
 
 ## How To run 
 ```sh
-# Option 1: Make
+# Option 1: make up => open pgAdmin => query
 make up
 make help
 
-#Option 2: psql
-psql
+#Option 2: psql => connect => query
+psql 
 
 \c w3schools
 
-SELECT * FROM Customers
+SELECT * FROM Customers # query
 ```
