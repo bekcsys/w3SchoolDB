@@ -1,23 +1,19 @@
 WITH aggFunc AS (
-    SELECT categoryid,
-        MAX(Price) as maxP,
-        AVG(Price) as avgP,
-        MIN(Price) as minP,
-        SUM(Price) as sumP
+SELECT categoryid,
+MAX(price) AS maxP,
+AVG(price) AS avgP
     FROM products
     GROUP BY categoryid
 ),
 catnames AS (
-    SELECT categoryid,
-        categoryname,
-        description
+SELECT categoryid,
+    categoryname,
+    description
     FROM categories
-) -- JOIN the two CTE's 
-SELECT c.categoryid,
+)
+SELECT
     c.categoryname,
     c.description,
-    a.maxP,
-    a.avgP,
-    a.minP
+a.*
 FROM aggFunc AS a
-    INNER JOIN catnames AS c ON a.categoryid = c.categoryid;
+INNER JOIN catnames AS c ON a.categoryid = c.categoryid;

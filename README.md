@@ -4,6 +4,8 @@ This repository creates a local copy of the [W3Schools SQL tutorial](https://www
 Original SQL: [`archive/w3schools.sql`](archive/w3schools.sql).
 
 ![W3Schools PostgreSQL database schema](doc/er_model.png)
+![psql](doc/psql.png)
+![PgAdmin](doc/pgadmin.png)
 
 ## How To run 
 ```sh
@@ -13,4 +15,8 @@ make help
 
 #Option 2: psql
 psql
+
+\c w3schools
+
+SELECT * FROM Customers
 ```
