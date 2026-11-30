@@ -1,6 +1,6 @@
 # W3Schools SQL Database
 
-The [W3Schools SQL tutorial database](https://www.w3schools.com/sql/) recreated in PostgreSQL using [SQL script](init/01_w3schools.sql) and packaged with Docker. The repository includes practice queries and notes.
+The [W3Schools SQL tutorial's](https://www.w3schools.com/sql/) database recreated in PostgreSQL using [SQL script](init/01_w3schools.sql) and packaged with Docker. The repository includes practice queries and notes.
 
 
 
