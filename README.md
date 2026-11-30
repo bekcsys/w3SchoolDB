@@ -1,8 +1,8 @@
 # W3Schools SQL Database
 
-The [W3Schools SQL tutorial database](https://www.w3schools.com/sql/) recreated in PostgreSQL and packaged with Docker. The repository includes practice queries and notes.
+The [W3Schools SQL tutorial database](https://www.w3schools.com/sql/) recreated in PostgreSQL using [SQL script](init/01_w3schools.sql) and packaged with Docker. The repository includes practice queries and notes.
 
-[Original SQL script](archive/w3schools.sql)
+
 
 ## Database Schema
 
@@ -14,9 +14,10 @@ Start the Docker services from the repository root.
 
 ```sh
 make up
+
+make help # see the available commands.
 ```
 
-Run `make help` to see the available commands.
 
 ### Option 1 — pgAdmin (Recommended)
 
